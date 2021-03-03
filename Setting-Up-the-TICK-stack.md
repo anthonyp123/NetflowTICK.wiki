@@ -7,7 +7,7 @@ We will install The Tick stack on dedicated Containers/VMs
 `apt update && apt install sudo gnupg2 apt-transport-https net-tools lsb-release -y`
 
 ### Installing Influxdb
-Influx is very straightforward to install, the installation instruction can be found [url=https://docs.influxdata.com/influxdb/v1.8/introduction/install/] here[/url]. The short is:
+Influx is very straightforward to install, the installation instruction can be found [HERE](https://docs.influxdata.com/influxdb/v1.8/introduction/install). The short is:
 
 `
 wget -qO- https://repos.influxdata.com/influxdb.key | sudo apt-key add -
