@@ -66,7 +66,7 @@ Uncomment
  `min-version = "tls1.2"`
 save your changes and exit the configuration (Ctrl + x then y then enter)
 
-## Start InfluxDB:## 
+## Start InfluxDB:
 
 `systemctl start influxdb`
 Connect to the database: 
