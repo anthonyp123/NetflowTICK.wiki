@@ -17,7 +17,7 @@ make install`
 
 Below are some of the additional configuration options you may want to enable. there is a good amount of database plugins, but unfortunately none for influxdb
 
-Optional Features:
+Optional Features:  
   --disable-option-checking        ignore unrecognized --enable/--with options  
   --disable-FEATURE                do not include FEATURE (same as --enable-FEATURE=no)  
   --enable-FEATURE[=ARG]           include FEATURE [ARG=yes]  
