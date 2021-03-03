@@ -4,15 +4,15 @@ We will be enabling a handful of these additional packages: ndpi, geoip(v2), jso
 
 First lets install all the required software:
 
-`apt update && apt install git libtool m4 automake pkg-config make libpcap-dev \
-default-libmysqlclient-dev librabbitmq-dev libmaxminddb-dev \
-libjansson-dev clang lsb-release locate gcc g++ -y && \
-git clone https://github.com/pmacct/pmacct.git && \
-cd pmacct && \
-./autogen.sh && \
-./configure --enable-ndpi --enable-geoipv2 \
---enable-jansson --enable-gnutls && \
-make
+`apt update && apt install git libtool m4 automake pkg-config make libpcap-dev \  
+default-libmysqlclient-dev librabbitmq-dev libmaxminddb-dev \  
+libjansson-dev clang lsb-release locate gcc g++ -y && \  
+git clone https://github.com/pmacct/pmacct.git && \  
+cd pmacct && \  
+./autogen.sh && \  
+./configure --enable-ndpi --enable-geoipv2 \  
+--enable-jansson --enable-gnutls && \  
+make \  
 make install`
 
 Below are some of the additional configuration options you may want to enable. there is a good amount of database plugins, but unfortunately none for influxdb
