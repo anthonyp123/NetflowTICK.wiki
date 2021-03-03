@@ -1,4 +1,4 @@
-First we will go through basic setup, and configuration of the TICK stack. We will also take a few steps for additional security.  
+First we will go through basic setup, and configuration of the TICK stack. We will also take a few additional steps to better secure the setup.  
 
 # Influxdb Server
 
