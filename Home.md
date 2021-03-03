@@ -1,0 +1,2 @@
+Welcome to the Netflow-TICK wiki!
+This is a work in progress, but will show start to finish how to set up pmacct (https://github.com/pmacct/pmacct) to ingest netflow/sflow into influxdb. From there the data can be parsed in many ways and utilized to make fancy graphs of varying degrees using kapacitor or Grafana. Eventually I will also show how to create force directed graphs and Sankey graphs to visualize the data. I will also show how to integrate BGPPlay into Grafana.
