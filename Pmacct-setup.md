@@ -2,6 +2,8 @@ Next we will setup the PMACCT server. It has many options for additional package
 We will be enabling a handful of these additional packages: ndpi, geoip(v2), json, and tls
 # Pmacct Server
 
+First lets install all the required software:
+
 `apt update && apt install git libtool m4 automake pkg-config make libpcap-dev \
 default-libmysqlclient-dev librabbitmq-dev libmaxminddb-dev \
 libjansson-dev clang lsb-release locate gcc g++ -y && \
@@ -13,6 +15,7 @@ cd pmacct && \
 make
 make install`
 
+Below are some of the additional configuration options you may want to enable. there is a good amount of database plugins, but unfortunately none for influxdb
 
 Optional Features:
   --disable-option-checking        ignore unrecognized --enable/--with options
