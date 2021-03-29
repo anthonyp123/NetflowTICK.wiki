@@ -71,7 +71,7 @@ save your changes and exit the configuration (Ctrl + x then y then enter)
 `systemctl start influxdb`
 Connect to the database: 
 `influx -ssl -unsafeSsl`
-using the `-unsafeSsl` option allows you to connect using localhost
+using the `-unsafeSsl` option allows you to connect using localhost, which is not covered by the ssl certificate
 Issue the auth command to set up the admin user 
 `auth
 username: admin(or whatever username you would like to use)
